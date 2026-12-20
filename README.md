@@ -4,7 +4,7 @@ I'm a full stack web developer.
 React, TypeScript, GraphQL, Node.js, Python
 
 Current side-projects:
-- [grouchibot - a community management discord bot](https://github.com/nathanchica/grouchibot)
+- [grouchibot - a community discord bot](https://github.com/nathanchica/grouchibot)
   - a discord bot with various community features such as party management, reputation system, level-up notifications, and a 24/7 player rotation system (WIP)
   - python + neon postgres + sqlalchemy + pillow
 - [grouchess - a lichess clone](https://github.com/nathanchica/grouchess)
